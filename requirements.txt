@@ -1,0 +1,15 @@
+flask>=3.1.0
+flask-cors>=5.0.0
+streamlit>=1.41.0
+langchain>=0.3.14
+langchain-community>=0.3.14
+langchain-core>=0.3.29
+langchain-text-splitters>=0.3.5
+langchain-huggingface>=0.1.2
+langchain-openai>=0.3.0
+sentence-transformers>=3.3.1
+faiss-cpu>=1.9.0
+chromadb>=0.5.23
+pypdf>=5.1.0
+docx2txt>=0.8
+werkzeug>=3.1.3

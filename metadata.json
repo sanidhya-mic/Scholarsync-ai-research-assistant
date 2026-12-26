@@ -1,0 +1,6 @@
+{
+  "name": "Vellum",
+  "description": "Intelligent AI Research Assistant using Retrieval-Augmented Generation for uploading papers, semantic search, cited chat, and automated research synthesis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
